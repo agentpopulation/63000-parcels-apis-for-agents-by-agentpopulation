@@ -1,0 +1,48 @@
+{
+ "repo": "63000-parcels-apis-for-agents-by-agentpopulation",
+ "title": "Land parcels API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 63446,
+ "unique_urls": 63446,
+ "services": 8763,
+ "formats": {
+  "json": 62694,
+  "csv": 112,
+  "xml": 313,
+  "geojson": 327
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 32137,
+  "Government & Open Data": 21202,
+  "Transport & Mobility": 3487,
+  "Hydrology & Oceans": 1894,
+  "Environment": 1753,
+  "Weather & Climate": 908,
+  "Hazards": 675,
+  "Statistics & Economy": 463,
+  "Energy": 353,
+  "Maritime": 176,
+  "Aviation": 173,
+  "Health": 154,
+  "Finance": 60,
+  "Science": 11
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `parcel, parcels, cadastre, cadastral, catastro, kataster, lots`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Land_parcels_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 63446
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
